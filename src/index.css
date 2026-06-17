@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary navy palette */
+  --color-primary-dark: #1e3a5f;
+  --color-primary: #2c5282;
+  --color-primary-light: #ebf4ff;
+  
+  /* Accent color */
+  --color-accent: #d97706;
+  --color-accent-dark: #b45309;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
